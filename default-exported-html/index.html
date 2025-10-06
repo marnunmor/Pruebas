@@ -1,0 +1,347 @@
+<!DOCTYPE html PUBLIC "XSLT-compat">
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="generatedBy" content="PROTEUS">
+<link rel="stylesheet" href="templates:///verification/resources/css/remus.css">
+<link rel="stylesheet" href="templates:///verification/resources/css/codehilite.css">
+<title>Project MADEJA RE</title>
+</head>
+<body>
+<div id="ers" data-proteus-id="ers"><div id="document_cover">
+<div id="project_name">Project MADEJA RE</div>
+<div id="document_logo"><img alt="Universidad de Sevilla" src="templates:///verification/resources/images/logo_us.gif"></div>
+<div id="document_name">System Requirements Specification</div>
+<div id="document_version">Version 1.0</div>
+<div id="document_date">Date 2025-09-22</div>
+<div id="document_prepared_for">Prepared for: <p class="tbd">?</p>
+</div>
+<div id="document_prepared_by">Prepared by: <p class="tbd">?</p>
+</div>
+</div></div>
+<div class="page-break"></div>
+<nav id="toc" role="navigation"><h1>Table of contents</h1>
+<ul class="toc_list toc_list_level_1">
+<li>1 <a href="#4NNJVrLqj7GC">Introduction</a>
+</li>
+<ul class="toc_list">
+<li>1.1 <a href="#58jqvZeZaStQ">Project scope</a>
+</li>
+<li>1.2 <a href="#9ksVmTKgUmmt">Project participants</a>
+</li>
+<ul class="toc_list">
+<li>1.2.1 <a href="#MZHmoReoRNF8">Participating organizations</a>
+</li>
+<li>1.2.2 <a href="#zcVz5tYAcuvm">People involved</a>
+</li>
+</ul>
+<li>1.3 <a href="#3LyaJUsAmkkP">Project objectives</a>
+</li>
+</ul>
+<li>2 <a href="#4x3rPxn2uobD">Information about the problem domain</a>
+</li>
+<ul class="toc_list">
+<li>2.1 <a href="#7HbFfySLhQCT">Introduction to the problem domain</a>
+</li>
+<li>2.2 <a href="#a5Ms3w2xSfc8">Glossary of terms of the problem domain</a>
+</li>
+</ul>
+<li>3 <a href="#3J5ijppbddtV">Description of the current situation</a>
+</li>
+<ul class="toc_list">
+<li>3.1 <a href="#4d6qQyR7RZa4">Pros and cons of the current situation</a>
+</li>
+<ul class="toc_list">
+<li>3.1.1 <a href="#nufsn8QCbGHV">Strengths of the current situation</a>
+</li>
+<li>3.1.2 <a href="#3Ktrn7NrgV5q">Weaknesses of the current situation</a>
+</li>
+</ul>
+<li>3.2 <a href="#4G3BXcLinFNU">Current business process models</a>
+</li>
+<ul class="toc_list">
+<li>3.2.1 <a href="#6Y4uP8mrsdxQ">Description of current business actors</a>
+</li>
+<li>3.2.2 <a href="#VZGY4DyUuTHR">Description of current business processes</a>
+</li>
+</ul>
+<li>3.3 <a href="#5CpyzSM3rLDq">Current technological environment</a>
+</li>
+<ul class="toc_list">
+<li>3.3.1 <a href="#PytM4Dt3hwFi">Description of the current hardware environment</a>
+</li>
+<li>3.3.2 <a href="#3q4UsckBMdvr">Description of the current software environment</a>
+</li>
+</ul>
+</ul>
+<li>4 <a href="#Wsvs75b6nmVw">Business needs</a>
+</li>
+<ul class="toc_list">
+<li>4.1 <a href="#7Anjx8FkGkaW">Business objectives</a>
+</li>
+<li>4.2 <a href="#4faEHS7cufLC">Business process models to be implemented</a>
+</li>
+<ul class="toc_list">
+<li>4.2.1 <a href="#7VEen7FJ9UPJ">Description of business actors to be implemented</a>
+</li>
+<li>4.2.2 <a href="#eTQ52ceQFEHe">Description of business processes to be implemented</a>
+</li>
+</ul>
+</ul>
+<li>5 <a href="#5M7xW9nhn9ii">Description of the subsystems of the system to be developed</a>
+</li>
+<li>6 <a href="#4cizAFfs3oo7">Requirements catalog of the system to be developed</a>
+</li>
+<ul class="toc_list">
+<li>6.1 <a href="#6inB9HZDFX8i">General system requirements</a>
+</li>
+<li>6.2 <a href="#3tGANbmZtmSe">System use cases</a>
+</li>
+<ul class="toc_list">
+<li>6.2.1 <a href="#4kNiUERUXUyf">System use case diagrams</a>
+</li>
+<li>6.2.2 <a href="#orJTku2FCsNF">Specification of system actors</a>
+</li>
+<li>6.2.3 <a href="#79UBMZWWCzNN">Specification of system use cases</a>
+</li>
+</ul>
+<li>6.3 <a href="#7QYhH9ieEmVo">Functional system requirements</a>
+</li>
+<ul class="toc_list">
+<li>6.3.1 <a href="#5c6oV9TunFjk">System information requirements</a>
+</li>
+<li>6.3.2 <a href="#3s4nJupKn9eG">System business rules requirements</a>
+</li>
+<li>6.3.3 <a href="#3avMeuEfU9zr">System behavioral requirements</a>
+</li>
+</ul>
+<li>6.4 <a href="#7A3PJqd94w4p">Non-functional system requirements</a>
+</li>
+<ul class="toc_list">
+<li>6.4.1 <a href="#82kv6dvaqq62">System reliability requirements</a>
+</li>
+<li>6.4.2 <a href="#885ca2cPdbLh">System usability requirements</a>
+</li>
+<li>6.4.3 <a href="#4HRm5FVTyBQX">System maintainability requirements</a>
+</li>
+<li>6.4.4 <a href="#3XrqZsdqDMZZ">System efficiency requirements</a>
+</li>
+<li>6.4.5 <a href="#5fWg7pwoNEYc">System portability requirements</a>
+</li>
+<li>6.4.6 <a href="#3PCvLobxHaQu">System portability requirements</a>
+</li>
+<li>6.4.7 <a href="#4kjBQjq58zZ2">Other non-functional system requirements</a>
+</li>
+</ul>
+<li>6.5 <a href="#6dgyk8nBCrN3">System technical constraints</a>
+</li>
+<li>6.6 <a href="#425js8b4QBZs">System integration requirements</a>
+</li>
+<li>6.7 <a href="#55ZkcGsG3LA8">Information about traceability</a>
+</li>
+</ul>
+<li>A <a href="#7yB2aYH4rvEA">Meeting minutes</a>
+</li>
+<li>B <a href="#X5rcZbzu3DCJ">Relevant documentation</a>
+</li>
+<li>C <a href="#4PgE8QTYZG5o">Glossary of acronyms and abbreviations</a>
+</li>
+</ul></nav><div class="page-break"></div>
+<div id="4NNJVrLqj7GC" data-proteus-id="4NNJVrLqj7GC">
+<h1>1 Introduction</h1>
+<div id="58jqvZeZaStQ" data-proteus-id="58jqvZeZaStQ"><h2>1.1 Project scope</h2></div>
+<div id="9ksVmTKgUmmt" data-proteus-id="9ksVmTKgUmmt">
+<h2>1.2 Project participants</h2>
+<div id="MZHmoReoRNF8" data-proteus-id="MZHmoReoRNF8"><h3>1.2.1 Participating organizations</h3></div>
+<div id="zcVz5tYAcuvm" data-proteus-id="zcVz5tYAcuvm"><h3>1.2.2 People involved</h3></div>
+</div>
+<div id="3LyaJUsAmkkP" data-proteus-id="3LyaJUsAmkkP"><h2>1.3 Project objectives</h2></div>
+</div>
+<div id="4x3rPxn2uobD" data-proteus-id="4x3rPxn2uobD">
+<h1>2 Information about the problem domain</h1>
+<div id="7HbFfySLhQCT" data-proteus-id="7HbFfySLhQCT"><h2>2.1 Introduction to the problem domain</h2></div>
+<div id="a5Ms3w2xSfc8" data-proteus-id="a5Ms3w2xSfc8"><h2>2.2 Glossary of terms of the problem domain</h2></div>
+</div>
+<div id="3J5ijppbddtV" data-proteus-id="3J5ijppbddtV">
+<h1>3 Description of the current situation</h1>
+<div id="4d6qQyR7RZa4" data-proteus-id="4d6qQyR7RZa4">
+<h2>3.1 Pros and cons of the current situation</h2>
+<div id="nufsn8QCbGHV" data-proteus-id="nufsn8QCbGHV"><h3>3.1.1 Strengths of the current situation</h3></div>
+<div id="3Ktrn7NrgV5q" data-proteus-id="3Ktrn7NrgV5q"><h3>3.1.2 Weaknesses of the current situation</h3></div>
+<div id="5Fx9y3bqwcYX" data-proteus-id="5Fx9y3bqwcYX"><table class="strength remus_table">
+<thead><tr>
+<th>
+<img src="templates:///verification/resources/images/strength.png"> STRG-001</th>
+<th class="name_column" colspan="1">Strength</th>
+</tr></thead>
+<tr>
+<th>Version</th>
+<td colspan="1">1.0 (2025-10-06)</td>
+</tr>
+<tr>
+<th>Description</th>
+<td colspan="1"><span class="tbd">To Be Determined</span></td>
+</tr>
+</table></div>
+<div id="f8djJswWQFSp" data-proteus-id="f8djJswWQFSp"><table class="strength remus_table">
+<thead><tr>
+<th>
+<img src="templates:///verification/resources/images/strength.png"> STRG-002</th>
+<th class="name_column" colspan="1">Strength</th>
+</tr></thead>
+<tr>
+<th>Version</th>
+<td colspan="1">1.0 (2025-10-06)</td>
+</tr>
+<tr>
+<th>Description</th>
+<td colspan="1"><span class="tbd">To Be Determined</span></td>
+</tr>
+</table></div>
+<div id="4Fj8SRD4iurz" data-proteus-id="4Fj8SRD4iurz"><table class="strength remus_table">
+<thead><tr>
+<th>
+<img src="templates:///verification/resources/images/strength.png"> STRG-003</th>
+<th class="name_column" colspan="1">Strength</th>
+</tr></thead>
+<tr>
+<th>Version</th>
+<td colspan="1">1.0 (2025-10-06)</td>
+</tr>
+<tr>
+<th>Description</th>
+<td colspan="1"><span class="tbd">To Be Determined</span></td>
+</tr>
+</table></div>
+<div id="6mYgvHByaj79" data-proteus-id="6mYgvHByaj79"><table class="strength remus_table">
+<thead><tr>
+<th>
+<img src="templates:///verification/resources/images/strength.png"> STRG-004</th>
+<th class="name_column" colspan="1">Strength</th>
+</tr></thead>
+<tr>
+<th>Version</th>
+<td colspan="1">1.0 (2025-10-06)</td>
+</tr>
+<tr>
+<th>Description</th>
+<td colspan="1"><span class="tbd">To Be Determined</span></td>
+</tr>
+</table></div>
+<div id="4tiwFQotcenG" data-proteus-id="4tiwFQotcenG"><table class="strength remus_table">
+<thead><tr>
+<th>
+<img src="templates:///verification/resources/images/strength.png"> STRG-005</th>
+<th class="name_column" colspan="1">Strength</th>
+</tr></thead>
+<tr>
+<th>Version</th>
+<td colspan="1">1.0 (2025-10-06)</td>
+</tr>
+<tr>
+<th>Description</th>
+<td colspan="1"><span class="tbd">To Be Determined</span></td>
+</tr>
+</table></div>
+<div id="4GXkmKQoekeQ" data-proteus-id="4GXkmKQoekeQ"><table class="strength remus_table">
+<thead><tr>
+<th>
+<img src="templates:///verification/resources/images/strength.png"> STRG-006</th>
+<th class="name_column" colspan="1">Strength</th>
+</tr></thead>
+<tr>
+<th>Version</th>
+<td colspan="1">1.0 (2025-10-06)</td>
+</tr>
+<tr>
+<th>Description</th>
+<td colspan="1"><span class="tbd">To Be Determined</span></td>
+</tr>
+</table></div>
+<div id="5Z3pLdSDW3rA" data-proteus-id="5Z3pLdSDW3rA"><table class="strength remus_table">
+<thead><tr>
+<th>
+<img src="templates:///verification/resources/images/strength.png"> STRG-007</th>
+<th class="name_column" colspan="1">Strength</th>
+</tr></thead>
+<tr>
+<th>Version</th>
+<td colspan="1">1.0 (2025-10-06)</td>
+</tr>
+<tr>
+<th>Description</th>
+<td colspan="1"><span class="tbd">To Be Determined</span></td>
+</tr>
+</table></div>
+<div id="3GWabG3i9uud" data-proteus-id="3GWabG3i9uud"><table class="strength remus_table">
+<thead><tr>
+<th>
+<img src="templates:///verification/resources/images/strength.png"> STRG-008</th>
+<th class="name_column" colspan="1">Strength</th>
+</tr></thead>
+<tr>
+<th>Version</th>
+<td colspan="1">1.0 (2025-10-06)</td>
+</tr>
+<tr>
+<th>Description</th>
+<td colspan="1"><span class="tbd">To Be Determined</span></td>
+</tr>
+</table></div>
+</div>
+<div id="4G3BXcLinFNU" data-proteus-id="4G3BXcLinFNU">
+<h2>3.2 Current business process models</h2>
+<div id="6Y4uP8mrsdxQ" data-proteus-id="6Y4uP8mrsdxQ"><h3>3.2.1 Description of current business actors</h3></div>
+<div id="VZGY4DyUuTHR" data-proteus-id="VZGY4DyUuTHR"><h3>3.2.2 Description of current business processes</h3></div>
+</div>
+<div id="5CpyzSM3rLDq" data-proteus-id="5CpyzSM3rLDq">
+<h2>3.3 Current technological environment</h2>
+<div id="PytM4Dt3hwFi" data-proteus-id="PytM4Dt3hwFi"><h3>3.3.1 Description of the current hardware environment</h3></div>
+<div id="3q4UsckBMdvr" data-proteus-id="3q4UsckBMdvr"><h3>3.3.2 Description of the current software environment</h3></div>
+</div>
+</div>
+<div id="Wsvs75b6nmVw" data-proteus-id="Wsvs75b6nmVw">
+<h1>4 Business needs</h1>
+<div id="7Anjx8FkGkaW" data-proteus-id="7Anjx8FkGkaW"><h2>4.1 Business objectives</h2></div>
+<div id="4faEHS7cufLC" data-proteus-id="4faEHS7cufLC">
+<h2>4.2 Business process models to be implemented</h2>
+<div id="7VEen7FJ9UPJ" data-proteus-id="7VEen7FJ9UPJ"><h3>4.2.1 Description of business actors to be implemented</h3></div>
+<div id="eTQ52ceQFEHe" data-proteus-id="eTQ52ceQFEHe"><h3>4.2.2 Description of business processes to be implemented</h3></div>
+</div>
+</div>
+<div id="5M7xW9nhn9ii" data-proteus-id="5M7xW9nhn9ii"><h1>5 Description of the subsystems of the system to be developed</h1></div>
+<div id="4cizAFfs3oo7" data-proteus-id="4cizAFfs3oo7">
+<h1>6 Requirements catalog of the system to be developed</h1>
+<div id="6inB9HZDFX8i" data-proteus-id="6inB9HZDFX8i"><h2>6.1 General system requirements</h2></div>
+<div id="3tGANbmZtmSe" data-proteus-id="3tGANbmZtmSe">
+<h2>6.2 System use cases</h2>
+<div id="4kNiUERUXUyf" data-proteus-id="4kNiUERUXUyf"><h3>6.2.1 System use case diagrams</h3></div>
+<div id="orJTku2FCsNF" data-proteus-id="orJTku2FCsNF"><h3>6.2.2 Specification of system actors</h3></div>
+<div id="79UBMZWWCzNN" data-proteus-id="79UBMZWWCzNN"><h3>6.2.3 Specification of system use cases</h3></div>
+</div>
+<div id="7QYhH9ieEmVo" data-proteus-id="7QYhH9ieEmVo">
+<h2>6.3 Functional system requirements</h2>
+<div id="5c6oV9TunFjk" data-proteus-id="5c6oV9TunFjk"><h3>6.3.1 System information requirements</h3></div>
+<div id="3s4nJupKn9eG" data-proteus-id="3s4nJupKn9eG"><h3>6.3.2 System business rules requirements</h3></div>
+<div id="3avMeuEfU9zr" data-proteus-id="3avMeuEfU9zr"><h3>6.3.3 System behavioral requirements</h3></div>
+</div>
+<div id="7A3PJqd94w4p" data-proteus-id="7A3PJqd94w4p">
+<h2>6.4 Non-functional system requirements</h2>
+<div id="82kv6dvaqq62" data-proteus-id="82kv6dvaqq62"><h3>6.4.1 System reliability requirements</h3></div>
+<div id="885ca2cPdbLh" data-proteus-id="885ca2cPdbLh"><h3>6.4.2 System usability requirements</h3></div>
+<div id="4HRm5FVTyBQX" data-proteus-id="4HRm5FVTyBQX"><h3>6.4.3 System maintainability requirements</h3></div>
+<div id="3XrqZsdqDMZZ" data-proteus-id="3XrqZsdqDMZZ"><h3>6.4.4 System efficiency requirements</h3></div>
+<div id="5fWg7pwoNEYc" data-proteus-id="5fWg7pwoNEYc"><h3>6.4.5 System portability requirements</h3></div>
+<div id="3PCvLobxHaQu" data-proteus-id="3PCvLobxHaQu"><h3>6.4.6 System portability requirements</h3></div>
+<div id="4kjBQjq58zZ2" data-proteus-id="4kjBQjq58zZ2"><h3>6.4.7 Other non-functional system requirements</h3></div>
+</div>
+<div id="6dgyk8nBCrN3" data-proteus-id="6dgyk8nBCrN3"><h2>6.5 System technical constraints</h2></div>
+<div id="425js8b4QBZs" data-proteus-id="425js8b4QBZs"><h2>6.6 System integration requirements</h2></div>
+<div id="55ZkcGsG3LA8" data-proteus-id="55ZkcGsG3LA8"><h2>6.7 Information about traceability</h2></div>
+</div>
+<div id="7yB2aYH4rvEA" data-proteus-id="7yB2aYH4rvEA"><h1>A Meeting minutes</h1></div>
+<div id="X5rcZbzu3DCJ" data-proteus-id="X5rcZbzu3DCJ"><h1>B Relevant documentation</h1></div>
+<div id="4PgE8QTYZG5o" data-proteus-id="4PgE8QTYZG5o"><h1>C Glossary of acronyms and abbreviations</h1></div>
+<script src="qrc:///qtwebchannel/qwebchannel.js"></script><script src="templates:///verification/resources/javascript/proteus.js"></script>
+</body>
+</html>
